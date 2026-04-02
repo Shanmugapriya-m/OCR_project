@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-brand-cream text-brand-slate;
+}
+
+.gradient-shell {
+  background: radial-gradient(circle at 0% 80%, rgba(153, 246, 228, 0.35), transparent 42%),
+    radial-gradient(circle at 100% 0%, rgba(244, 201, 93, 0.18), transparent 40%),
+    linear-gradient(135deg, #f7f4ed, #eef8f6);
+}
+
+.input-ui {
+  @apply w-full rounded-xl border border-teal-100 bg-white px-3 py-2 text-sm outline-none transition focus:border-brand-teal focus:ring-2 focus:ring-teal-100;
+}
